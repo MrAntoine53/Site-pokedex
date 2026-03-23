@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pokedex</title>
+    <link rel="icon" type="image/x-icon" href="./ressources-sae105/favicon.ico">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bulma.min.css">
+    <link rel="stylesheet" href="./css/google.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="rectangle"> 
+        <div class="arrière">
+        <div class="led-bleu"></div>
+        </div>
+        <div class="led-container">
+        <div class="led-rouge"></div>
+        <div class="led-jaune"></div>
+        <div class="led-vert"></div>
+        </div>
+        <div class="ecran-principal">
+            <a href="connection.html">
+        <img src="./image/imagestart.png" alt="Image Start">
+    </a>
+    <div class="texte-clignotant">
+        PRESS START
+    </div>
+        </div>
+        <div class="ecran-vert">
+            <div class="phrase-intro">
+            <p id="phrase-intro"></p>
+            </div>
+        </div>
+    <div class="croix">
+        <div class="columns is-gapless is-multiline">
+            <div class="column is-one-third">
+                
+            </div>
+            <div class="column is-one-third">
+                <button class="button is-dark is-fullwidth"></button>
+            </div>
+            <div class="column is-one-third">
+                
+            </div>
+
+            <div class="column is-one-third">
+                <button class="button is-dark is-fullwidth"></button>
+            </div>
+            <div class="column is-one-third">
+                <button class="button is-dark is-fullwidth"></button>
+            </div>
+            <div class="column is-one-third">
+                <button class="button is-dark is-fullwidth"></button>
+            </div>
+
+            <div class="column is-one-third"> 
+            </div>
+            <div class="column is-one-third">
+                <button class="button is-dark is-fullwidth"></button>
+            </div>
+            <div class="column is-one-third">
+            </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
+<script>
+const mots = ["L'encyclopédie complète de tous vos Pokémon favoris.",
+               "Toutes les stats, toutes les évolutions, au même endroit.",
+               "La base de données ultime pour les Dresseurs.",
+               "Bienvenue, Dresseur ! Quel compagnon cherchez-vous aujourd'hui ?",
+               "Votre voyage commence ici. Complétez votre savoir.",
+               "Prêt à tout savoir pour devenir le Maître de la Ligue ?",
+               "Ouvrez le Pokédex et découvrez les secrets de chaque créature."];
+               const indexAleatoire = Math.floor(Math.random() * mots.length);
+
+                const motChoisi = mots[indexAleatoire];
+
+                const elementHtml = document.getElementById("phrase-intro");
+                if (elementHtml) {
+                    elementHtml.textContent = motChoisi;
+                }
+
+        function entrerSurLeSite() {
+            window.location.href = "connection.html"; 
+        }
+        window.addEventListener('click', entrerSurLeSite);
+        window.addEventListener('keydown', entrerSurLeSite);
+        window.addEventListener('touchstart', entrerSurLeSite);
+
+    </script>
